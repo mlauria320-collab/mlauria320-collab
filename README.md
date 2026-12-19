@@ -91,19 +91,6 @@ Primer año aprobado.
 
 - Español: nativo.
 - Inglés: B2.
-
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mlauria320-collab&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mlauria320-collab&layout=compact&theme=default&hide_border=true)
-
-</div>
-
 ---
 
 ## 🎯 Objetivos
